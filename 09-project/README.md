@@ -13,21 +13,30 @@
 
 **Версия:** 1.0.0.
 
-**Платформа готовой сборки:** macOS.
+**Платформы готовой сборки:** macOS и Windows (64-bit).
 
 **Дата сдачи проекта:** 21.12.2026.
 
 ## Скачать игру
 
-[Скачать Escape the Maze v1.0.0 для macOS](https://github.com/susannastepanyan25-creator/csharp-team/releases/tag/escape-the-maze-v1.0.0)
+## Скачать игру
+
+- [Скачать игру для macOS](https://github.com/susannastepanyan25-creator/csharp-team/releases/download/escape-the-maze-v1.0.0/EscapeTheMaze-macOS.zip)
+- [Скачать игру для Windows](https://github.com/susannastepanyan25-creator/csharp-team/releases/download/escape-the-maze-v1.0.0/EscapeTheMaze-Windows.zip)
 
 Для запуска готовой игры установка Unity не требуется.
 
-1. Перейдите по ссылке на релиз.
-2. Скачайте архив EscapeTheMaze-macOS.zip.
-3. Распакуйте архив.
-4. Запустите приложение EscapeTheMaze.
+### Запуск на macOS
 
+1. Скачайте архив для macOS.
+2. Распакуйте архив.
+3. Откройте приложение EscapeTheMaze.
+
+### Запуск на Windows
+
+1. Скачайте архив для Windows.
+2. Полностью распакуйте архив.
+3. Запустите файл EscapeTheMaze.exe.
 ## Скриншоты игры
 
 ### Начало уровня
